@@ -7,7 +7,7 @@ export default Plugin.define({
   id: 'personal.strata-autoload',
   async setup() {
     const python = join(process.env.LOCALAPPDATA, 'Strata/terminal/current/python/python.exe');
-    const script = resolve(fileURLToPath(new URL('../../scripts/strata/router.py', import.meta.url)));
+    const script = resolve(fileURLToPath(new URL('./scripts/router.py', import.meta.url)));
     await new Promise((accept, reject) => {
       const child = spawn(python, [script, '--ensure'], {
         windowsHide: true, stdio: 'ignore',

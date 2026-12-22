@@ -3,6 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { ".": "./server.mjs" },
-  "peerDependencies": { "@opencode/plugin": "2.6.4" }
+  "exports": {
+    ".": "./server.mjs"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "2.6.4"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "python -B -m unittest discover -s scripts -p test_router.py -v"
+  }
 }
